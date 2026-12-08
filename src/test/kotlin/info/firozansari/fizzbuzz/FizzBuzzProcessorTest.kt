@@ -27,6 +27,6 @@ class FizzBuzzProcessorTest {
     @Test
     fun FizzBuzzThreeAndFiveNumbers() {
         val fb = FizzBuzzProcessor
-        assertEquals("Buzz", fb.convert(5))
+        assertEquals("FizzBuzz", fb.convert(15))
     }
 }
