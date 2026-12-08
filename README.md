@@ -71,6 +71,7 @@ Examples are grouped from foundational katas to collaborative and multi-componen
 
 | Example | Source | Tests | Guide | TDD Concepts Covered |
 | :--- | :--- | :--- | :--- | :--- |
+| **Game of Life (Discovery TDD)** | [`gameoflife`](src/main/kotlin/info/firozansari/gameoflife) | [`gameoflife` tests](src/test/kotlin/info/firozansari/gameoflife) | [`README`](src/test/kotlin/info/firozansari/gameoflife/README.md) | Discovery Testing / Outside-In TDD, MockK collaborator tree, sealed `Contents`, infinite grid, Conway pattern acceptance tests |
 | **Bank Account (Outside-In)** | [`bankaccount`](src/main/kotlin/info/firozansari/bankaccount) | [`bankaccount` tests](src/test/kotlin/info/firozansari/bankaccount) | [`README`](src/test/kotlin/info/firozansari/bankaccount/README.md) | Double-loop Outside-In TDD, Acceptance Test + Unit Tests, `Clock` injection, Fakes vs. MockK `verifyOrder` |
 | **Payment Broker** | [`payment`](src/main/kotlin/info/firozansari/payment) | [`PaymentBrokerTest`](src/test/kotlin/info/firozansari/payment/PaymentBrokerTest.kt) | [`README`](src/test/kotlin/info/firozansari/payment/README.md) | MockK `@MockK`, stubbing collaborators, verifying side effects do not fire on failure |
 | **Book Store Service** | [`store`](src/main/kotlin/info/firozansari/store) | [`BookServiceImplTest`](src/test/kotlin/info/firozansari/store/BookServiceImplTest.kt) | — | Repository pattern, Decorator (`ErrorCheckingBookRepository`), MockK `@ExtendWith(MockKExtension::class)` |
@@ -91,7 +92,7 @@ Examples are grouped from foundational katas to collaborative and multi-componen
 - **[Test-Driven Development (PDF)](docs/Test-driven-development.pdf)** — Foundational TDD overview.
 - **[TDD Example Walkthrough (PDF)](docs/Test%20Driven%20Development%20(TDD)_%20Example%20Walkthrough.pdf)** — Step-by-step walkthrough.
 - **[JetBrains: TDD with Kotlin](https://www.jetbrains.com/help/idea/tdd-with-kotlin.html#summary)** — Official JetBrains IntelliJ IDEA guide.
-- **Game of Life Kata**: Inspired by [kata-gameoflife](https://github.com/andrej-dyck/kata-gameoflife) (available on the `game-of-life` branch).
+- **Game of Life Kata**: Inspired by Justin Searls' [*How I Use Test Doubles*](https://blog.testdouble.com/posts/2015-09-10-how-i-use-test-doubles/) and [kata-gameoflife](https://github.com/andrej-dyck/kata-gameoflife) — see [`gameoflife/README.md`](src/test/kotlin/info/firozansari/gameoflife/README.md).
 
 ---
 

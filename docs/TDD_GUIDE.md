@@ -58,6 +58,7 @@ This repository includes examples of both major TDD styles so you can compare th
 - **Test doubles**: Use mocks/stubs (`MockK`) or lightweight fakes to discover collaborator interfaces before implementing them.
 - **Best for**: Application services, orchestration layers, ports & adapters, and I/O boundaries.
 - **Examples in this repo**:
+  - [`gameoflife`](../src/test/kotlin/info/firozansari/gameoflife/README.md) — Discovery Testing collaborator tree (`SimulatesConway` → `ReplacesWorld` → `ReplacesCell`) + Conway pattern acceptance tests
   - [`bankaccount`](../src/test/kotlin/info/firozansari/bankaccount/PrintStatementAcceptanceTest.kt) — Outer acceptance test (`PrintStatementAcceptanceTest`) + inner unit tests (`AccountServiceTest`, `StatementPrinterTest`)
   - [`payment`](../src/test/kotlin/info/firozansari/payment/PaymentBrokerTest.kt) — Verifying collaboration with `WalletInterface` and `PaymentProviderInterface`
   - [`store`](../src/test/kotlin/info/firozansari/store/BookServiceImplTest.kt) — Service + repository contract
@@ -167,4 +168,5 @@ If you are working through this repository for study or team workshops, try this
 5. **Password Validator** — Practice sealed types and composable Kotlin functional rules.
 6. **Payment Broker** — Practice MockK collaborator stubbing and negative verification.
 7. **Bank Account** — Practice full double-loop Outside-In TDD with acceptance + unit tests.
-8. **Multi-Currency Money & Parking Lot** — Explore richer OOP domain modeling driven by tests.
+8. **Game of Life** — Practice Discovery Testing across a multi-level collaborator tree with both MockK unit tests and pattern acceptance tests.
+9. **Multi-Currency Money & Parking Lot** — Explore richer OOP domain modeling driven by tests.
